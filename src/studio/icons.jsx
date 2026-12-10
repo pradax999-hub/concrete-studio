@@ -1,0 +1,35 @@
+// Minimal 20px line icons.
+const P = {
+  select: 'M5 3l10 6.5-4.5 1.2L8.6 15z',
+  pan: 'M10 2v16M2 10h16M10 2l-2.5 2.5M10 2l2.5 2.5M10 18l-2.5-2.5M10 18l2.5-2.5M2 10l2.5-2.5M2 10l2.5 2.5M18 10l-2.5-2.5M18 10l-2.5 2.5',
+  wall: 'M3 15L15 3M5.5 17.5L17.5 5.5M3 15l2.5 2.5M15 3l2.5 2.5',
+  room: 'M4 4h12v12H4zM2 4h2M4 2v2M16 2v2M18 4h-2M2 16h2M4 18v-2M16 18v-2M18 16h-2',
+  door: 'M3 17h4V5M7 5a12 12 0 0 1 10 12M13 17h4',
+  window: 'M2 8h16M2 12h16M2 8v4M18 8v4M8 8v4M12 8v4',
+  item: 'M3 9h14v5H3zM5 9V6h10v3M4 14v2M16 14v2',
+  measure: 'M2 14L14 2l4 4L6 18zM5 11l1.5 1.5M8 8l2 2M11 5l1.5 1.5',
+  undo: 'M6 8H13a4 4 0 0 1 0 8H8M6 8l3-3M6 8l3 3',
+  redo: 'M14 8H7a4 4 0 0 0 0 8h5M14 8l-3-3M14 8l-3 3',
+  trash: 'M4 6h12M8 6V4h4v2M6 6l1 11h6l1-11',
+  copy: 'M7 7h9v9H7zM4 13V4h9',
+  rotate: 'M15 5a7 7 0 1 0 2 5M15 5V1M15 5h-4',
+  fit: 'M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4',
+  grid: 'M3 3h14v14H3zM3 8h14M3 12h14M8 3v14M12 3v14',
+  magnet: 'M5 3v7a5 5 0 0 0 10 0V3M5 6h3M12 6h3M8 3v7a2 2 0 0 0 4 0V3',
+  ruler: 'M2 7h16v6H2zM6 7v3M10 7v4M14 7v3',
+  sun: 'M10 6a4 4 0 1 0 0 8a4 4 0 0 0 0-8M10 1v2M10 17v2M1 10h2M17 10h2M3.6 3.6l1.4 1.4M15 15l1.4 1.4M3.6 16.4L5 15M15 5l1.4-1.4',
+  download: 'M10 3v10M6 9l4 4 4-4M3 15v2h14v-2',
+  upload: 'M10 13V3M6 7l4-4 4 4M3 15v2h14v-2',
+  plus: 'M10 4v12M4 10h12',
+  close: 'M5 5l10 10M15 5L5 15',
+  panel: 'M3 3h14v14H3zM12 3v14',
+  angle: 'M3 17h14M3 17L13 5M8 17a6 6 0 0 0-1.8-4.3',
+  back: 'M12 4l-6 6 6 6',
+  spark: 'M10 2v4M10 14v4M2 10h4M14 10h4M5 5l2 2M13 13l2 2M5 15l2-2M13 7l2-2',
+  cube: 'M10 2l7 4v8l-7 4-7-4V6zM3 6l7 4 7-4M10 10v8',
+  plan2d: 'M3 3h14v14H3zM3 10h7v7M10 3v4',
+  split: 'M3 3h14v14H3zM10 3v14',
+};
+export default function Icon({ n, s = 20 }) {
+  return <svg width={s} height={s} viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={P[n]} /></svg>;
+}
