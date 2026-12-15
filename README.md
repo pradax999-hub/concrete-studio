@@ -27,5 +27,5 @@ React 19, Vite, Three.js, GSAP + ScrollTrigger, Lenis, Framer Motion. Шрифт
 
 ## Публікація
 
-- **GitHub Pages:** у репозиторії є `.github/workflows/pages.yml`. Після push у гілку `main` сайт збирається й публікується автоматично (у налаштуваннях репозиторію: Settings → Pages → Source: GitHub Actions).
+- **GitHub Pages:** `.github/workflows/pages.yml` після кожного push у `main` збирає сайт і кладе його в гілку `gh-pages`. У Settings → Pages: Source — Deploy from a branch, Branch — `gh-pages`, папка `/ (root)`. Адреса: https://pradax999-hub.github.io/concrete-studio/
 - **Netlify:** `netlify.toml` уже налаштований (збірка `npm run build`, папка `dist`). Можна підключити репозиторій у Netlify або перетягнути папку `dist` у Netlify Drop.
